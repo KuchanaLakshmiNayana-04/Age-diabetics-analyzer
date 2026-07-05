@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Diabetes Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<div class="container">
+  
+  <h1 id="districtName"></h1>
+
+  <div class="metrics">
+    <p><b>Total Cases:</b> <span id="totalCasesMetric"></span></p>
+    <p><b>Average Prevalence:</b> <span id="avgPrevalenceMetric"></span></p>
+    <p><b>Highest Age Group:</b> <span id="highAgeGroupMetric"></span></p>
+  </div>
+
+  <canvas id="ageGroupChart"></canvas>
+
+  <h2>Age Group-wise Data</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>Age Group</th>
+        <th>Prevalence (%)</th>
+        <th>Total Cases</th>
+        <th>Daily Avg</th>
+        <th>Monthly Avg</th>
+      </tr>
+    </thead>
+    <tbody id="dataBody"></tbody>
+  </table>
+
+  <!-- Awareness Section -->
+  <h2 style="margin-top:40px;">Health Awareness & Prevention Guide</h2>
+
+  <h3>Select Language (Google Translate)</h3>
+  <div id="google_translate_element"></div>
+
+  <div id="awarenessText" style="
+      margin-top:25px;
+      padding:20px;
+      background:#f7faff;
+      border-left:5px solid #007bff;
+      border-radius:8px;
+      line-height:1.6;
+      font-size:1.1rem;">
+  </div>
+
+</div>
+
+<!-- IMPORTANT: Load these BEFORE app.js -->
+<script src="data.js"></script>
+<script src="app.js"></script>
+
+<!-- GOOGLE TRANSLATOR SCRIPT (must be inside body) -->
+<script type="text/javascript">
+  function googleTranslateElementInit() {
+    new google.translate.TranslateElement({
+      pageLanguage: 'en',
+      includedLanguages: 'hi,ta,te,kn,ml,bn,gu,mr,pa,ur,or,sa,as,brx,doi,ks,mai,mni,ne,sd,sat,si',
+      layout: google.translate.TranslateElement.InlineLayout.HORIZONTAL
+    }, 'google_translate_element');
+  }
+</script>
+
+<script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+</body>
+</html>

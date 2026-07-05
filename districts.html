@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Select District</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>Select a District</h1>
+
+  <h3 id="stateName"></h3>
+
+  <select id="districtSelect"></select>
+
+  <button onclick="goToDashboard()">View Dashboard</button>
+</div>
+
+<!-- Load data.js BEFORE app.js so stateDistricts / diabetesData exist -->
+<script src="data.js"></script>
+<script src="app.js"></script>
+
+</body>
+</html>
